@@ -8,6 +8,6 @@
   "firmware_revision": "ac0b9396ef4f54b5d546758159ab7bb6aeb2529b",
   "url": "firmware/t1b1/trezor-t1b1-1.15.0-bitcoinonly.bin",
   "fingerprint": "b12fbc351ab6c26a846c2736f26aa3dee32914a4dd4a2e6e46313eea81fcbf9a",
-  "changelog": "* Lowered the maximum auto-lock delay to 149 hours to match the core firmware.\n* Disable multisig change detection for per-node derivation paths.\n* Don't display XPUB with mismatched curve.\n* Improved USB request handling.",
+  "changelog": "* Disable downgrading firmware to lower versions.\n* Lowered the maximum auto-lock delay to 149 hours to match the core firmware.\n* Disable multisig change detection for per-node derivation paths.\n* Don't display XPUB with mismatched curve.\n* Improved USB request handling.",
   "translations": {}
 }
