@@ -1,0 +1,27 @@
+{
+  "required": false,
+  "version": [2, 13, 2],
+  "min_bootloader_version": [2, 1, 7],
+  "min_firmware_version": [2, 8, 3],
+  "bootloader_version": [2, 1, 19],
+  "firmware_revision": "ac0b9396ef4f54b5d546758159ab7bb6aeb2529b",
+  "url": "firmware/t3b1/trezor-t3b1-2.13.2-bitcoinonly.bin",
+  "fingerprint": "9e7c8573a2bd1f6adf262915e76bdda8f3632095678990a679f8edb82bafa7a4",
+  "changelog": "* Lowered the maximum auto-lock delay to 149 hours.\n* Show the error screen instead of freezing when the firmware crashes inside an interrupt handler.\n* Fix a crash when a USB host sends unexpected data in the status stage of a control transfer.\n* Fixed a crash on every boot after setting the auto-lock delay to its maximum value.\n* Disable multisig change detection for per-node derivation paths.\n* Don't display XPUB with mismatched curve.\n* Fix parts of a text with a carriage return not being displayed.\n* Hardened USB endpoint reception handling.\n* Hardened handling of PINs passed to the kernel and secure monitor.\n* Hardened handling of output lengths returned by the kernel and secure monitor.\n* Hardened input checks in the graphics driver.\n* Hardened the secure monitor's peripheral configuration.\n* SLIP-24: Invalidate address MACs issued by earlier firmware versions.\n* Show the code point of characters that cannot be displayed.\n* Stricter verification of bootloader updates.",
+  "translations": {
+    "cs-CZ": "firmware/translations/t3b1/translation-T3B1-cs-CZ-2.13.2.bin",
+    "de-DE": "firmware/translations/t3b1/translation-T3B1-de-DE-2.13.2.bin",
+    "es-ES": "firmware/translations/t3b1/translation-T3B1-es-ES-2.13.2.bin",
+    "fr-FR": "firmware/translations/t3b1/translation-T3B1-fr-FR-2.13.2.bin",
+    "id-ID": "firmware/translations/t3b1/translation-T3B1-id-ID-2.13.2.bin",
+    "pt-BR": "firmware/translations/t3b1/translation-T3B1-pt-BR-2.13.2.bin"
+  },
+  "translations_metadata": {
+    "cs-CZ": { "status": "production" },
+    "de-DE": { "status": "beta" },
+    "es-ES": { "status": "production" },
+    "fr-FR": { "status": "beta" },
+    "id-ID": { "status": "beta" },
+    "pt-BR": { "status": "beta" }
+  }
+}

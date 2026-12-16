@@ -1,6 +1,29 @@
 [
   {
     "required": false,
+    "version": [2, 13, 2],
+    "min_bootloader_version": [2, 1, 13],
+    "min_firmware_version": [2, 9, 3],
+    "bootloader_version": [2, 1, 19],
+    "firmware_revision": "ac0b9396ef4f54b5d546758159ab7bb6aeb2529b",
+    "translations": ["cs-CZ", "de-DE", "es-ES", "fr-FR", "id-ID", "pt-BR"],
+    "translations_metadata": {
+      "cs-CZ": { "status": "production" },
+      "de-DE": { "status": "beta" },
+      "es-ES": { "status": "production" },
+      "fr-FR": { "status": "beta" },
+      "id-ID": { "status": "beta" },
+      "pt-BR": { "status": "production" }
+    },
+    "url": "data/firmware/t3w1/trezor-t3w1-2.13.2.bin",
+    "fingerprint": "53e6a219f661279d79585f46ade127db0276c33469686bc295c90931585d03eb",
+    "changelog": "* Ethereum: Clear signing THORChain (incl. Swapkit swaps in Trezor Suite), ENS, CoW Swap, and many other dApps.\n* Lowered the maximum auto-lock delay to 149 hours.\n* Show an eye icon in the passphrase input as a hint that holding it reveals the passphrase.\n* Ethereum: MetaMask delegation contract removed from the EIP-7702 allowlist (experimental feature).\n* Remove Tezos support.\n* Remove Groestlcoin support.\n* Remove SmartCash support.\n* Fix a crash when a USB host sends unexpected data in the status stage of a control transfer.\n* Fixed a crash on every boot after setting the auto-lock delay to its maximum value.\n* Solana: Accept sysvar accounts loaded from address lookup tables, except in Stake program instructions.\n* Solana, Ethereum, Stellar: Show a timestamp before year 1970 or after year 9999 as a note with the number instead of an incorrect date.\n* Cardano: Issue the address MAC only for addresses fully controlled by the wallet.\n* Cardano: Reject network IDs that do not fit into the address header.\n* Disable multisig change detection for per-node derivation paths.\n* Disallow spending non-BTC coins from Bitcoin derivation paths.\n* Don't display XPUB with mismatched curve.\n* Fix parts of a text with a carriage return not being displayed.\n* Hardened USB endpoint reception handling.\n* Hardened handling of PINs passed to the kernel and secure monitor.\n* Hardened handling of output lengths returned by the kernel and secure monitor.\n* Hardened input checks in the graphics driver.\n* Hardened the secure monitor's peripheral configuration.\n* SLIP-24: Invalidate address MACs issued by earlier firmware versions.\n* Show the code point of characters that cannot be displayed.\n* Solana: Always show the allocated account in System Program Allocate instructions.\n* Solana: Show a path warning for non-standard derivation paths when safety checks are disabled.\n* Stricter verification of bootloader updates.\n* Hardened device attestation signing.",
+    "url_bitcoinonly": "data/firmware/t3w1/trezor-t3w1-2.13.2-bitcoinonly.bin",
+    "fingerprint_bitcoinonly": "31e50f6c112ca295149da93156c8543d27003a851289571b6f2cfcfc0f470600",
+    "changelog_bitcoinonly": "* Lowered the maximum auto-lock delay to 149 hours.\n* Show an eye icon in the passphrase input as a hint that holding it reveals the passphrase.\n* Fix a crash when a USB host sends unexpected data in the status stage of a control transfer.\n* Fixed a crash on every boot after setting the auto-lock delay to its maximum value.\n* Disable multisig change detection for per-node derivation paths.\n* Don't display XPUB with mismatched curve.\n* Fix parts of a text with a carriage return not being displayed.\n* Hardened USB endpoint reception handling.\n* Hardened handling of PINs passed to the kernel and secure monitor.\n* Hardened handling of output lengths returned by the kernel and secure monitor.\n* Hardened input checks in the graphics driver.\n* Hardened the secure monitor's peripheral configuration.\n* SLIP-24: Invalidate address MACs issued by earlier firmware versions.\n* Show the code point of characters that cannot be displayed.\n* Stricter verification of bootloader updates.\n* Hardened device attestation signing."
+  },
+  {
+    "required": false,
     "version": [2, 13, 1],
     "min_bootloader_version": [2, 1, 13],
     "min_firmware_version": [2, 9, 3],
